@@ -66,7 +66,7 @@ updateDOM = (options) => {
         <option>Select...</option>
         <?php
 
-        $sql = "select  base_id,base_name from Base";
+        $sql = "select  base_id,base_name from base";
         $stmt = $mysqli->prepare($sql);
         $stmt->execute();
         $result = $stmt->get_result();
